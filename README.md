@@ -26,6 +26,7 @@ Have working machine learning project to showcase or found issues with the links
 - [Neural Melody Autocompletion](https://codepen.io/teropa/pen/gvwwZL) - Similar to Neural Arpeggiator.
 - [Deep Roll](https://codepen.io/teropa/pen/zpbLOj) - Music generator.
 - [Latent Cycles](https://codepen.io/teropa/pen/rdoPbG) - Music generator.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 👀 Computer Vision
 
